@@ -1,9 +1,0 @@
-Firebase Kurulum Adimlari (AI-Orc)
-==================================
-
-1. Firebase Console (https://console.firebase.google.com/) uzerinde yeni proje olusturun.
-2. Web uygulamasi ekleyin ve 6 adet config degerini alin.
-3. Build -> Authentication bolumunden Email/Password ve Google girisini aktif edin.
-4. Build -> Firestore Database olusturun ve Rules sekmesine firestore.rules icerigini yapistirip Publish edin.
-5. Proje kokunde .env.local dosyasi olusturup .env.example icindeki 6 degiskeni doldurun.
-6. Vercel deploy sonrasinda ayni 6 degiskeni Vercel Environment Variables kismina ve canli domaini Firebase Authorized Domains listesine ekleyin.

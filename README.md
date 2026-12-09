@@ -36,7 +36,7 @@ cd AI-Orc
 npm install
 ```
 
-Firebase ortam değişkenleri için `.env.example` dosyasını `.env.local` olarak kopyalayıp değerleri doldurun. Ayrıntılı kurulum adımları `FIREBASE_SETUP.txt` dosyasında yer alır.
+Firebase ortam değişkenleri için `.env.example` dosyasını `.env.local` olarak kopyalayıp kendi Firebase Web App değerlerinizi doldurun.
 
 ```bash
 npm run dev
