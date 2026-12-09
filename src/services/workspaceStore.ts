@@ -26,7 +26,7 @@ export function saveLocalWorkspace(state: WorkspaceState): void {
   try {
     localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(state));
   } catch {
-    // Ignore storage quota errors gracefully
+    return;
   }
 }
 
