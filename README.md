@@ -48,4 +48,4 @@ npm run build
 ## Canlı Yayın
 
 - **GitHub:** https://github.com/Erlik-1417/AI-Orc
-- **Canlı Demo (Vercel):** *(Deploy sonrası eklenecek)*
+- **Canlı Demo (Vercel):** https://ai-orc.vercel.app/
